@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470"><rect width="100%" height="100%" fill="white"/>
+<text x="420.0" y="26.0" font-size="16" text-anchor="middle" font-weight="bold" font-family="sans-serif">Q6 BEC LHR 0: работа потоков, размер задачи 4 (8 потоков)</text>
+<text x="240.0" y="63.0" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif">Threads</text>
+<line x1="70.0" y1="405.0" x2="410.0" y2="405.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="409.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">0</text>
+<line x1="70.0" y1="339.0" x2="410.0" y2="339.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="343.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">25M</text>
+<line x1="70.0" y1="273.0" x2="410.0" y2="273.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="277.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">50M</text>
+<line x1="70.0" y1="207.0" x2="410.0" y2="207.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="211.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">75M</text>
+<line x1="70.0" y1="141.0" x2="410.0" y2="141.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="145.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">100M</text>
+<line x1="70.0" y1="75.0" x2="410.0" y2="75.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="62.0" y="79.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">125M</text>
+<line x1="70.0" y1="405.0" x2="410.0" y2="405.0" stroke="#000" stroke-width="1"/>
+<line x1="70.0" y1="405.0" x2="70.0" y2="75.0" stroke="#000" stroke-width="1"/>
+<rect x="76.4" y="151.3" width="29.7" height="253.7" fill="#1f77b4"/>
+<text x="91.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T0</text>
+<rect x="118.9" y="248.0" width="29.7" height="157.0" fill="#1f77b4"/>
+<text x="133.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T1</text>
+<rect x="161.4" y="224.6" width="29.7" height="180.4" fill="#1f77b4"/>
+<text x="176.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T2</text>
+<rect x="203.9" y="244.1" width="29.7" height="160.9" fill="#1f77b4"/>
+<text x="218.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T3</text>
+<rect x="246.4" y="259.3" width="29.7" height="145.7" fill="#1f77b4"/>
+<text x="261.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T4</text>
+<rect x="288.9" y="221.1" width="29.7" height="183.9" fill="#1f77b4"/>
+<text x="303.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T5</text>
+<rect x="331.4" y="250.9" width="29.7" height="154.1" fill="#1f77b4"/>
+<text x="346.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T6</text>
+<rect x="373.9" y="222.2" width="29.7" height="182.8" fill="#1f77b4"/>
+<text x="388.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T7</text>
+<line x1="70.0" y1="227.7" x2="410.0" y2="227.7" stroke="#333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="410.0" y="221.7" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">среднее; max/avg = 1.43</text>
+<text x="240.0" y="452.0" font-size="12" text-anchor="middle" font-weight="normal" font-family="sans-serif">поток</text>
+<text x="640.0" y="63.0" font-size="13" text-anchor="middle" font-weight="bold" font-family="sans-serif">Fork/Join</text>
+<line x1="470.0" y1="405.0" x2="810.0" y2="405.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="409.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">0</text>
+<line x1="470.0" y1="339.0" x2="810.0" y2="339.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="343.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">25M</text>
+<line x1="470.0" y1="273.0" x2="810.0" y2="273.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="277.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">50M</text>
+<line x1="470.0" y1="207.0" x2="810.0" y2="207.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="211.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">75M</text>
+<line x1="470.0" y1="141.0" x2="810.0" y2="141.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="145.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">100M</text>
+<line x1="470.0" y1="75.0" x2="810.0" y2="75.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="462.0" y="79.0" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">125M</text>
+<line x1="470.0" y1="405.0" x2="810.0" y2="405.0" stroke="#000" stroke-width="1"/>
+<line x1="470.0" y1="405.0" x2="470.0" y2="75.0" stroke="#000" stroke-width="1"/>
+<rect x="476.4" y="195.1" width="29.7" height="209.9" fill="#d62728"/>
+<text x="491.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T0</text>
+<rect x="518.9" y="175.7" width="29.7" height="229.3" fill="#d62728"/>
+<text x="533.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T1</text>
+<rect x="561.4" y="253.6" width="29.7" height="151.4" fill="#d62728"/>
+<text x="576.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T2</text>
+<rect x="603.9" y="246.3" width="29.7" height="158.7" fill="#d62728"/>
+<text x="618.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T3</text>
+<rect x="646.4" y="197.5" width="29.7" height="207.5" fill="#d62728"/>
+<text x="661.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T4</text>
+<rect x="688.9" y="252.6" width="29.7" height="152.4" fill="#d62728"/>
+<text x="703.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T5</text>
+<rect x="731.4" y="213.2" width="29.7" height="191.8" fill="#d62728"/>
+<text x="746.2" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T6</text>
+<rect x="773.9" y="287.3" width="29.7" height="117.7" fill="#d62728"/>
+<text x="788.8" y="421.0" font-size="11" text-anchor="middle" font-weight="normal" font-family="sans-serif">T7</text>
+<line x1="470.0" y1="227.7" x2="810.0" y2="227.7" stroke="#333" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="810.0" y="221.7" font-size="11" text-anchor="end" font-weight="normal" font-family="sans-serif">среднее; max/avg = 1.29</text>
+<text x="640.0" y="452.0" font-size="12" text-anchor="middle" font-weight="normal" font-family="sans-serif">поток</text>
+<text x="16.0" y="235.0" font-size="12" text-anchor="middle" font-weight="normal" font-family="sans-serif" transform="rotate(-90 16 235.0)">маршрутов перебрано</text>
+</svg>
