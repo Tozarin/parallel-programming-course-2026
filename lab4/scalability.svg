@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 475" width="850" height="475" role="img" aria-labelledby="title description">
+  <title id="title">Масштабируемость MapReduce: уровни 1 и 2</title>
+  <desc id="description">Среднее полное время стенда по трём запускам для P = 1, 2, 4 и 8. Level 1: 1,0720; 1,0913; 1,0803; 1,0243 с. Level 2: 0,3217; 0,3040; 0,3077; 0,3080 с. Фиксированы seed 404 и четыре Map-воркера.</desc>
+  <rect width="850" height="475" fill="#fff"/>
+  <g font-family="system-ui, sans-serif" fill="#152238">
+    <text x="90" y="32" font-size="22" font-weight="700">Масштабируемость MapReduce</text>
+    <path d="M90 65H790 M90 115H790 M90 165H790 M90 215H790 M90 265H790 M90 315H790 M90 365H790" fill="none" stroke="#dbe2ea"/>
+    <path d="M90 65V365H790" fill="none" stroke="#536176"/>
+    <g text-anchor="end" font-size="14">
+      <text x="80" y="70">1,2</text><text x="80" y="120">1,0</text>
+      <text x="80" y="170">0,8</text><text x="80" y="220">0,6</text>
+      <text x="80" y="270">0,4</text><text x="80" y="320">0,2</text>
+      <text x="80" y="370">0</text>
+    </g>
+    <path d="M90 365v6 M190 365v6 M390 365v6 M790 365v6" stroke="#536176"/>
+    <g text-anchor="middle" font-size="15">
+      <text x="90" y="390">1</text><text x="190" y="390">2</text>
+      <text x="390" y="390">4</text><text x="790" y="390">8</text>
+      <text x="440" y="418">Число партиций P</text>
+      <text x="28" y="215" transform="rotate(-90 28 215)">Полное время стенда, с</text>
+    </g>
+    <g stroke="#1d4ed8" fill="#1d4ed8">
+      <polyline points="90,97 190,92.167 390,94.917 790,108.917" fill="none" stroke-width="3"/>
+      <circle cx="90" cy="97" r="4"/><circle cx="190" cy="92.167" r="4"/>
+      <circle cx="390" cy="94.917" r="4"/><circle cx="790" cy="108.917" r="4"/>
+      <path d="M215 446h32" stroke-width="3"/><circle cx="231" cy="446" r="4"/>
+    </g>
+    <g stroke="#b54708" fill="#b54708">
+      <polyline points="90,284.583 190,289 390,288.083 790,288" fill="none" stroke-width="3" stroke-dasharray="8 5"/>
+      <rect x="86" y="280.583" width="8" height="8"/><rect x="186" y="285" width="8" height="8"/>
+      <rect x="386" y="284.083" width="8" height="8"/><rect x="786" y="284" width="8" height="8"/>
+      <path d="M450 446h32" stroke-width="3" stroke-dasharray="8 5"/><rect x="462" y="442" width="8" height="8"/>
+    </g>
+    <text x="257" y="451" font-size="15">Level 1 — без Combiner</text>
+    <text x="492" y="451" font-size="15">Level 2 — с Combiner</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 416" role="img" aria-labelledby="title">
+<title id="title">Время стенда для 4 и 8 мапперов на Level 1 и Level 2</title>
+<rect width="760" height="416" fill="white"/>
+<g font-family="sans-serif" fill="#182235" font-size="14">
+<text x="380" y="29" text-anchor="middle" font-size="21">Масштабируемость: 4 и 8 мапперов</text>
+<text x="18" y="55">Время, с</text>
+<path d="M75 320H696 M75 260H696 M75 200H696 M75 140H696 M75 80H696" stroke="#d8dee8"/>
+<path d="M75 80V320H696" fill="none" stroke="#68778a"/>
+<g text-anchor="end"><text x="65" y="325">0</text><text x="65" y="265">0,3</text><text x="65" y="205">0,6</text><text x="65" y="145">0,9</text><text x="65" y="85">1,2</text></g>
+<g text-anchor="middle"><text x="102" y="343">1</text><text x="291" y="343">2</text><text x="480" y="343">4</text><text x="669" y="343">8</text><text x="386" y="368">Число партиций P</text></g>
+<g fill="none" stroke-width="3">
+<path stroke="#1559a4" d="M102 111.18L291 102.48 480 112.24 669 101.58 M30 395h20"/>
+<path stroke="#008063" stroke-dasharray="6 4" d="M102 126.56L291 97.70 480 102.28 669 93.50 M212 395h20"/>
+<path stroke="#a02974" d="M102 258.96L291 259.18 480 259.12 669 259.16 M394 395h20"/>
+<path stroke="#a44e00" stroke-dasharray="6 4" d="M102 256.06L291 255.12 480 259.16 669 258.12 M576 395h20"/>
+</g>
+<text x="56" y="400">L1 · 4 маппера</text><text x="238" y="400">L1 · 8 мапперов</text><text x="420" y="400">L2 · 4 маппера</text><text x="602" y="400">L2 · 8 мапперов</text>
+</g>
+</svg>
